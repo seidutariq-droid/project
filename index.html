@@ -3,17 +3,22 @@
 <html lang="nl">
 <head>
     <meta charset="UTF-8">
-    <title>Mijn Game Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ontdek Sekiro: Shadows Die Twice, de wereld van de shinobi.">
+    <title>Sekiro | Shadows Die Twice</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="script" href="script.js">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<header>
-    <h1>sekiro</h1>
+<header class="navbar">
+    <a href="#home" class="logo">SEKIRO<span>.</span></a>
+
     <nav>
         <a href="#home">Home</a>
-        <a href="#info">Informatie</a>
+        <a href="#info">Over de game</a>
         <a href="#media">Media</a>
         <a href="#ontwikkelaars">Ontwikkelaars</a>
         <a href="#faq">FAQ</a>
@@ -21,46 +26,120 @@
     </nav>
 </header>
 
-<section id="home">
-    <h2>Welkom bij Sekiro</h2>
-    <p>Ontdek een geweldige game vol avontuur en actie!</p>
-</section>
+<main>
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="subtitle">FROM SOFTWARE PRESENTS</p>
+            <h1>SEKIRO</h1>
+            <h2>SHADOWS DIE TWICE</h2>
+            <p class="hero-text">
+                Een wereld vol gevaar. Een pad vol eer.
+                Eén shinobi die zijn lot moet bepalen.
+            </p>
+            <a href="#info" class="btn">ONTDEK DE GAME</a>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
 
-<section id="info">
-    <h2>Informatie over de game</h2>
-    <p>In deze game ontdek je een grote wereld met verschillende personages en speciale abilities.</p>
-</section>
+    <section id="info" class="section">
+        <p class="subtitle">THE WAY OF THE SHINOBI</p>
+        <h2>Over de game</h2>
+        <div class="info-content">
+            <div>
+                <h3>Een reis vol avontuur</h3>
+                <p>
+                    Sekiro: Shadows Die Twice is een actie-avonturenspel
+                    waarin je speelt als een shinobi die zijn meester
+                    moet beschermen en wraak moet nemen op zijn vijanden.
+                </p>
+                <p>
+                    Verken een prachtige Japanse wereld, neem het op tegen
+                    gevaarlijke tegenstanders en beheers de kunst van het zwaard.
+                </p>
+            </div>
+            <div class="info-card">
+                <h3>Game informatie</h3>
+                <p><strong>Ontwikkelaar:</strong> FromSoftware</p>
+                <p><strong>Uitgever:</strong> Activision</p>
+                <p><strong>Genre:</strong> Action / Adventure</p>
+                <p><strong>Releasedatum:</strong> 22 maart 2019</p>
+                <p><strong>Hoofdpersonage:</strong> Wolf</p>
+            </div>
+        </div>
+    </section>
 
-<section id="media">
-    <h2>Media</h2>
-    <img src="https://images.hdqwalls.com/download/sekiro-shadows-die-twice-copy-br-3840x2400.jpg" alt="Game afbeelding">
-    <img src="https://blog-uploads.eneba.games/uploads/2026/07/sekiro-shadows-die-twice-goty-edition-flying-warrior-how-to-get-sekiro-shadows-die-twice-goty-edition-free.webp" alt="Game afbeelding">
-    <p>Bekijk hier foto's en video's van de game.</p>
-</section>
+    <section id="media" class="section media-section">
+        <p class="subtitle">EXPLORE THE WORLD</p>
+        <h2>Media</h2>
 
-<section id="ontwikkelaars">
-    <h2>Ontwikkelaars</h2>
-    <p>Deze game is gemaakt door FromSoftware.</p>
-</section>
+        <div class="gallery">
+            <img src="https://images.hdqwalls.com/download/sekiro-shadows-die-twice-copy-br-3840x2400.jpg" alt="Sekiro in de gamewereld">
+            <img src="https://blog-uploads.eneba.games/uploads/2026/07/sekiro-shadows-die-twice-goty-edition-flying-warrior-how-to-get-sekiro-shadows-die-twice-goty-edition-free.webp" alt="Sekiro artwork">
+        </div>
+        <p class="media-caption">Een blik op de wereld van Sekiro.</p>
+    </section>
 
-<section id="faq">
-    <h2>Veelgestelde vragen</h2>
-    <p><b>Is de game gratis?</b></p>
-    <p>Nee je moet de game kopen.</p>
+    <section id="ontwikkelaars" class="section">
+        <p class="subtitle">THE CREATORS</p>
+        <h2>Ontwikkelaars</h2>
+        <p class="center-text">
+            Sekiro is ontwikkeld door <strong>FromSoftware</strong>,
+            bekend van uitdagende actie-avonturenspellen.
+            De game is geregisseerd door Hidetaka Miyazaki.
+        </p>
+    </section>
 
-    <p><b>Op welke apparaten kan ik spelen?</b></p>
-    <p>Op verschillende apparaten.</p>
-</section>
+    <section id="faq" class="section faq-section">
+        <p class="subtitle">GOT QUESTIONS?</p>
+        <h2>Veelgestelde vragen</h2>
 
-<section id="reviews">
-    <h2>Reviews</h2>
-    <p>"Een geweldige game!" - Speler 1</p>
-    <p>"Heel leuk om te spelen!" - Speler 2</p>
-</section>
+        <details>
+            <summary>Is Sekiro gratis?</summary>
+            <p>Nee, Sekiro is een betaalde game.</p>
+        </details>
 
+        <details>
+            <summary>Op welke apparaten kan ik spelen?</summary>
+            <p>De game is beschikbaar op PC, PlayStation 4 en Xbox One.</p>
+        </details>
 
+        <details>
+            <summary>Wie heeft Sekiro gemaakt?</summary>
+            <p>De game is ontwikkeld door FromSoftware.</p>
+        </details>
+
+        <details>
+            <summary>Is Sekiro een moeilijke game?</summary>
+            <p>Ja, de game staat bekend om zijn uitdagende gevechten en timing.</p>
+        </details>
+    </section>
+
+    <section id="reviews" class="section">
+        <p class="subtitle">PLAYER OPINIONS</p>
+        <h2>Reviews</h2>
+
+        <div class="reviews">
+            <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Een geweldige game met uitdagende gevechten en een prachtige wereld."</p>
+                <h4>Speler 1</h4>
+            </article>
+
+            <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"De combat en sfeer maken deze game echt bijzonder."</p>
+                <h4>Speler 2</h4>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <a href="#home" class="logo">SEKIRO<span>.</span></a>
+    <p>Fanwebsite over Sekiro: Shadows Die Twice.</p>
+    <p>© 2026 - Niet-officiële fanwebsite.</p>
+</footer>
 
 <script src="script.js"></script>
-
 </body>
 </html>

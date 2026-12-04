@@ -7,13 +7,13 @@
 }
 
 body {
-    background-color: #080808;
+    background: #080808;
     font-family: Arial, sans-serif;
     color: white;
     text-align: center;
 }
 
-/* HEADER */
+
 header {
     background: #111;
     padding: 25px;
@@ -29,7 +29,6 @@ header h1 {
     text-transform: uppercase;
 }
 
-/* NAVIGATIE */
 nav {
     margin-top: 15px;
 }
@@ -39,7 +38,6 @@ nav a {
     margin: 12px;
     text-decoration: none;
     font-size: 15px;
-    transition: 0.3s;
 }
 
 nav a:hover {
@@ -48,7 +46,6 @@ nav a:hover {
     padding-bottom: 5px;
 }
 
-/* SECTIES */
 section {
     background: #151515;
     margin: 40px auto;
@@ -57,7 +54,6 @@ section {
     max-width: 1000px;
     border: 1px solid #292929;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
-    transition: 0.3s;
 }
 
 section:hover {
@@ -78,14 +74,12 @@ section p {
     margin: 12px 0;
 }
 
-/* AFBEELDINGEN */
 img {
     width: 300px;
     max-width: 100%;
     margin: 15px;
     border-radius: 8px;
     border: 2px solid #333;
-    transition: 0.4s;
 }
 
 img:hover {
@@ -94,7 +88,6 @@ img:hover {
     box-shadow: 0 0 20px rgba(230, 0, 0, 0.4);
 }
 
-/* BUTTONS */
 button {
     background: #a00000;
     color: white;
@@ -103,21 +96,16 @@ button {
     border-radius: 5px;
     cursor: pointer;
     font-size: 15px;
-    transition: 0.3s;
 }
 
 button:hover {
     background: #e60000;
-    transform: translateY(-3px);
-    box-shadow: 0 5px 15px rgba(230, 0, 0, 0.4);
 }
 
-/* LINKS */
 a {
     transition: 0.3s;
 }
 
-/* FOOTER */
 footer {
     background: #111;
     color: #aaa;
@@ -125,7 +113,6 @@ footer {
     border-top: 2px solid #a00000;
 }
 
-/* MOBIELE VERSIE */
 @media (max-width: 600px) {
     header h1 {
         font-size: 28px;
